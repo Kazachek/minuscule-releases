@@ -4,15 +4,15 @@
     <channel>
         <title>Minuscule</title>
         <item>
-            <title>Minuscule 1.26.0</title>
-            <pubDate>Thu, 24 Dec 2026 23:52:57 +0000</pubDate>
-            <sparkle:version>43</sparkle:version>
-            <sparkle:shortVersionString>1.26.0</sparkle:shortVersionString>
+            <title>Minuscule 1.27.0</title>
+            <pubDate>Fri, 25 Dec 2026 22:41:51 +0000</pubDate>
+            <sparkle:version>44</sparkle:version>
+            <sparkle:shortVersionString>1.27.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             
-            <enclosure url="https://github.com/Kazachek/minuscule-releases/releases/download/v1.26.0/Minuscule.dmg"
+            <enclosure url="https://github.com/Kazachek/minuscule-releases/releases/download/v1.27.0/Minuscule.dmg"
                        type="application/octet-stream"
-                       sparkle:edSignature="01TYp9G+buMqwwiQ+g2/0cYq7LSm30rFUUxYDDWHi6Y8va0TJ82Ei+iht/SXVsCoJBTg/PjICg2n1MbMDI5YCQ==" length="2866695" />
+                       sparkle:edSignature="PbK0B/ugHqKPtTh802/zA61PmO2OSZg+xiSlKSrWLYj0pjlEFrgkogg/js0aQMkBCaMzhjq6Bhuo4WWaiQaSBw==" length="2880963" />
         </item>
     </channel>
 </rss>
